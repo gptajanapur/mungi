@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="mr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ग्रामपंचायत कार्यालय मुंगी | तालुका शेवगाव, जिल्हा अहिल्यानगर</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        marathi: ['"Noto Sans Devanagari"', 'sans-serif'],
+                    },
+                    colors: {
+                        govNavy: '#0B2545',
+                        govDark: '#081C36',
+                        govBg: '#F4F6F9',
+                        govBorder: '#CBD5E1',
+                        govGold: '#C89211',
+                        indiaSaffron: '#FF671F',
+                        indiaGreen: '#046A38',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            font-size: 16px;
+        }
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background-color: #F4F6F9;
+            color: #1E293B;
+        }
+        /* तिरंगा पट्टी (Indian Tricolor Strip) */
+        .tricolor-strip {
+            height: 5px;
+            width: 100%;
+            display: flex;
+        }
+        .tricolor-strip .saffron { flex: 1; background-color: #FF671F; }
+        .tricolor-strip .white   { flex: 1; background-color: #FFFFFF; }
+        .tricolor-strip .green   { flex: 1; background-color: #046A38; }
+
+        /* ताज्या सूचना स्क्रोलिंग पट्टी */
+        @keyframes tickerMove {
+            0%   { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        .ticker-content {
+            display: inline-block;
+            white-space: nowrap;
+            animation: tickerMove 34s linear infinite;
+        }
+        .ticker-wrapper:hover .ticker-content {
+            animation-play-state: paused;
+        }
+        /* अधिकृत हीरो बॅकग्राउंड */
+        .gov-hero {
+            background: linear-gradient(135deg, #081C36 0%, #0B2545 60%, #133B6B 100%);
+        }
+    </style>
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+
+    <!-- ==================== 1. टॉप अ‍ॅक्सेसिबिलिटी युटिलिटी बार (#081C36) ==================== -->
+    <div class="bg-govDark text-slate-100 text-xs py-1.5 border-b border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-2 font-medium">
+                <i class="fa-solid fa-landmark text-govGold"></i>
+                <span>महाराष्ट्र शासन | ग्राम विकास विभाग</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 sm:gap-4">
+                <!-- फॉन्ट आकार नियंत्रणे (A-, A, A+) -->
+                <div class="flex items-center gap-1 border-r border-slate-600 pr-3" aria-label="फॉन्ट आकार बदला">
+                    <span class="text-slate-300 hidden sm:inline mr-1">मजकूर:</span>
+                    <button type="button" onclick="changeFontSize(-1)" class="px-1.5 py-0.5 rounded bg-slate-800 hover:bg-govGold hover:text-govDark transition font-bold" title="अक्षर लहान करा">A-</button>
+                    <button type="button" onclick="resetFontSize()" class="px-1.5 py-0.5 rounded bg-slate-700 hover:bg-govGold hover:text-govDark transition font-bold" title="मूळ आकार">A</button>
+                    <button type="button" onclick="changeFontSize(1)" class="px-1.5 py-0.5 rounded bg-slate-800 hover:bg-govGold hover:text-govDark transition font-bold" title="अक्षर मोठे करा">A+</button>
+                </div>
+                <a href="mailto:mungigp@gmail.com" class="hover:text-govGold transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-envelope text-govGold"></i>
+                    <span>mungigp@gmail.com</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 2. अधिकृत हेडर बॅनर ==================== -->
+    <header class="bg-white py-3.5 sm:py-4">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <!-- डावी बाजू: अधिकृत SVG मुद्रा व नाव -->
+            <a href="#home" class="flex items-center gap-3.5 text-center sm:text-left">
+                <!-- अधिकृत शैलीतील SVG सील -->
+                <div class="w-14 h-14 sm:w-16 sm:h-16 shrink-0" aria-hidden="true">
+                    <svg viewBox="0 0 100 100" class="w-full h-full">
+                        <circle cx="50" cy="50" r="47" fill="#0B2545" stroke="#C89211" stroke-width="4"/>
+                        <circle cx="50" cy="50" r="39" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="3,2"/>
+                        <path d="M50 18 L58 34 L76 34 L61 45 L67 62 L50 51 L33 62 L39 45 L24 34 L42 34 Z" fill="#C89211"/>
+                        <rect x="28" y="67" width="44" height="5" rx="2" fill="#FFFFFF"/>
+                        <rect x="34" y="75" width="32" height="4" rx="2" fill="#FF671F"/>
+                        <circle cx="50" cy="50" r="10" fill="#0B2545" stroke="#FFFFFF" stroke-width="2"/>
+                        <circle cx="50" cy="50" r="4" fill="#046A38"/>
+                    </svg>
+                </div>
+                <div>
+                    <h1 class="text-xl sm:text-2xl md:text-3xl font-extrabold text-govNavy tracking-tight leading-tight">
+                        ग्रामपंचायत कार्यालय मुंगी
+                    </h1>
+                    <p class="text-sm sm:text-base font-semibold text-slate-600 mt-0.5">
+                        तालुका शेवगाव, जिल्हा अहिल्यानगर (महाराष्ट्र)
+                    </p>
+                </div>
+            </a>
+
+            <!-- उजवी बाजू: शासकीय बॅजेस -->
+            <div class="flex flex-wrap justify-center items-center gap-2.5">
+                <a href="https://aaplesarkar.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer"
+                   class="px-3.5 py-2 rounded-lg border border-govBorder bg-govBg hover:border-govNavy transition flex items-center gap-2 text-xs sm:text-sm font-bold text-govNavy shadow-sm">
+                    <i class="fa-solid fa-shield-halved text-indiaSaffron text-base"></i>
+                    <span>आपले सरकार</span>
+                </a>
+                <a href="https://egramswaraj.gov.in/" target="_blank" rel="noopener noreferrer"
+                   class="px-3.5 py-2 rounded-lg border border-govBorder bg-govBg hover:border-govNavy transition flex items-center gap-2 text-xs sm:text-sm font-bold text-govNavy shadow-sm">
+                    <i class="fa-solid fa-globe text-indiaGreen text-base"></i>
+                    <span>ई-ग्रामस्वराज</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 3. भारतीय तिरंगा पट्टी ==================== -->
+    <div class="tricolor-strip" aria-hidden="true">
+        <div class="saffron"></div>
+        <div class="white"></div>
+        <div class="green"></div>
+    </div>
+
+    <!-- ==================== 4. मुख्य नेव्हिगेशन बार (#0B2545, Sticky) ==================== -->
+    <nav class="bg-govNavy text-white sticky top-0 z-40 shadow-md border-b border-govGold/40">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <!-- डेस्कटॉप मेनू -->
+            <div class="hidden lg:flex items-center text-sm font-semibold">
+                <a href="#home" class="px-4 py-3.5 hover:bg-govDark border-b-2 border-transparent hover:border-govGold transition">मुख्य पृष्ठ</a>
+                <a href="#stats" class="px-4 py-3.5 hover:bg-govDark border-b-2 border-transparent hover:border-govGold transition">गावाची माहिती</a>
+                <a href="#education" class="px-4 py-3.5 hover:bg-govDark border-b-2 border-transparent hover:border-govGold transition">शाळा व अंगणवाडी</a>
+                <a href="#staff" class="px-4 py-3.5 hover:bg-govDark border-b-2 border-transparent hover:border-govGold transition">कर्मचारी निर्देशिका</a>
+                <a href="#portals" class="px-4 py-3.5 hover:bg-govDark border-b-2 border-transparent hover:border-govGold transition">शासकीय दुवे</a>
+                <a href="#gallery" class="px-4 py-3.5 hover:bg-govDark border-b-2 border-transparent hover:border-govGold transition">फोटो गॅलरी</a>
+                <a href="#contact" class="px-4 py-3.5 bg-govGold text-govDark hover:bg-amber-500 font-bold transition">संपर्क व तक्रार</a>
+            </div>
+
+            <!-- मोबाईल लेबल व टॉगल बटण -->
+            <span class="lg:hidden py-3 text-sm font-bold text-amber-300">मुख्य मेनू</span>
+            <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 text-white hover:bg-govDark rounded-lg" aria-label="मेनू उघडा">
+                <i class="fa-solid fa-bars text-lg"></i>
+            </button>
+        </div>
+
+        <!-- मोबाईल ड्रॉपडाऊन मेनू -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-govDark border-t border-slate-700 px-4 py-2 space-y-1 text-sm font-semibold">
+            <a href="#home" class="mobile-link block px-3 py-2.5 rounded hover:bg-govNavy">मुख्य पृष्ठ</a>
+            <a href="#stats" class="mobile-link block px-3 py-2.5 rounded hover:bg-govNavy">गावाची माहिती</a>
+            <a href="#education" class="mobile-link block px-3 py-2.5 rounded hover:bg-govNavy">शाळा व अंगणवाडी</a>
+            <a href="#staff" class="mobile-link block px-3 py-2.5 rounded hover:bg-govNavy">कर्मचारी निर्देशिका</a>
+            <a href="#portals" class="mobile-link block px-3 py-2.5 rounded hover:bg-govNavy">शासकीय दुवे</a>
+            <a href="#gallery" class="mobile-link block px-3 py-2.5 rounded hover:bg-govNavy">फोटो गॅलरी</a>
+            <a href="#contact" class="mobile-link block px-3 py-2.5 rounded bg-govGold text-govDark text-center font-bold mt-1">संपर्क व तक्रार</a>
+        </div>
+    </nav>
+
+    <!-- ==================== 5. ताज्या सूचना स्क्रोलिंग पट्टी ==================== -->
+    <div class="bg-white border-b border-govBorder flex items-center overflow-hidden">
+        <div class="bg-indiaSaffron text-white text-xs sm:text-sm font-bold px-3.5 sm:px-5 py-2.5 shrink-0 flex items-center gap-2 z-10 shadow-sm">
+            <i class="fa-solid fa-bullhorn"></i>
+            <span>ताज्या सूचना</span>
+        </div>
+        <div class="ticker-wrapper overflow-hidden w-full py-2.5">
+            <div class="ticker-content text-xs sm:text-sm font-semibold text-govNavy space-x-10">
+                <span>• ग्रामपंचायत कार्यालय मुंगी, ता. शेवगाव, जि. अहिल्यानगर — अधिकृत माहिती व नागरिक संवाद संकेतस्थळ.</span>
+                <span>• पाणी पुरवठा नळ वितरक खातेदार: ५०२ | घरपट्टी एकूण खातेदार: १,८१८ — वेळेत कर भरणा करून गावविकासात सहकार्य करा.</span>
+                <span>• गावात एकूण ५ जिल्हा परिषद प्राथमिक शाळा व ७ अंगणवाडी केंद्रे कार्यरत आहेत.</span>
+                <span>• अधिकृत संपर्क ईमेल: mungigp@gmail.com | आर्थिक व लेखा अहवालांसाठी ई-ग्रामस्वराज पोर्टलला भेट द्या.</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 6. अधिकृत हीरो बॅनर ==================== -->
+    <section id="home" class="gov-hero text-white py-12 sm:py-16 border-b-4 border-govGold">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/25 text-amber-300 text-xs sm:text-sm font-semibold mb-4">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>पारदर्शक व गतिमान ग्रामप्रशासन</span>
+            </div>
+            <h2 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold leading-tight mb-4">
+                ग्रामपंचायत कार्यालय मुंगी — आपले सहर्ष स्वागत आहे
+            </h2>
+            <p class="max-w-3xl mx-auto text-sm sm:text-base text-slate-200 leading-relaxed mb-8">
+                तालुका शेवगाव, जिल्हा अहिल्यानगर अंतर्गत मुंगी गावाची लोकसंख्या, क्षेत्रफळ, शैक्षणिक सुविधा, पदाधिकारी/कर्मचारी निर्देशिका आणि महत्त्वाचे शासकीय दुवे एकाच ठिकाणी उपलब्ध करून दिले आहेत.
+            </p>
+            <div class="flex flex-wrap justify-center gap-3">
+                <a href="#staff" class="px-6 py-3 rounded-lg bg-govGold hover:bg-amber-500 text-govDark font-bold text-sm shadow transition flex items-center gap-2">
+                    <i class="fa-solid fa-users"></i> कर्मचारी निर्देशिका पहा
+                </a>
+                <a href="#contact" class="px-6 py-3 rounded-lg bg-white text-govNavy hover:bg-slate-100 font-bold text-sm shadow transition flex items-center gap-2">
+                    <i class="fa-solid fa-file-pen"></i> तक्रार व सूचना नोंदवा
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. गावाची आकडेवारी (KPI Cards) ==================== -->
+    <section id="stats" class="py-12 max-w-7xl mx-auto px-4 w-full">
+        <div class="border-l-4 border-govNavy pl-3.5 mb-7">
+            <h3 class="text-xl sm:text-2xl font-extrabold text-govNavy">गावाची मुख्य आकडेवारी</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">मुंगी ग्रामपंचायतीची मूलभूत सामाजिक, भौगोलिक व प्रशासकीय माहिती</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+            <!-- कार्ड 1: एकूण लोकसंख्या -->
+            <div class="bg-white border border-govBorder border-t-4 border-t-govNavy rounded-lg p-5 shadow-sm">
+                <div class="flex items-start justify-between">
+                    <div>
+                        <p class="text-xs font-bold text-slate-500 uppercase tracking-wide">एकूण लोकसंख्या</p>
+                        <p class="text-3xl font-extrabold text-govNavy mt-1">6,611</p>
+                    </div>
+                    <div class="w-10 h-10 rounded-lg bg-govBg text-govNavy flex items-center justify-center border border-govBorder">
+                        <i class="fa-solid fa-people-group text-lg"></i>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-600 mt-3 pt-2.5 border-t border-slate-100">
+                    अनु. जाती: <strong class="text-slate-900">962</strong> &nbsp;|&nbsp; अनु. जमाती: <strong class="text-slate-900">288</strong>
+                </p>
+            </div>
+
+            <!-- कार्ड 2: गावाचे क्षेत्रफळ -->
+            <div class="bg-white border border-govBorder border-t-4 border-t-indiaGreen rounded-lg p-5 shadow-sm">
+                <div class="flex items-start justify-between">
+                    <div>
+                        <p class="text-xs font-bold text-slate-500 uppercase tracking-wide">गावाचे क्षेत्रफळ</p>
+                        <p class="text-3xl font-extrabold text-indiaGreen mt-1">3030.14 <span class="text-base font-bold">हे.</span></p>
+                    </div>
+                    <div class="w-10 h-10 rounded-lg bg-govBg text-indiaGreen flex items-center justify-center border border-govBorder">
+                        <i class="fa-solid fa-map-location-dot text-lg"></i>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-600 mt-3 pt-2.5 border-t border-slate-100">
+                    बागायती: <strong class="text-slate-900">1552 हे.</strong> &nbsp;|&nbsp; जिरायती: <strong class="text-slate-900">1170 हे.</strong>
+                </p>
+            </div>
+
+            <!-- कार्ड 3: घरपट्टी एकूण खातेदार -->
+            <div class="bg-white border border-govBorder border-t-4 border-t-govGold rounded-lg p-5 shadow-sm">
+                <div class="flex items-start justify-between">
+                    <div>
+                        <p class="text-xs font-bold text-slate-500 uppercase tracking-wide">घरपट्टी एकूण खातेदार</p>
+                        <p class="text-3xl font-extrabold text-govNavy mt-1">1,818</p>
+                    </div>
+                    <div class="w-10 h-10 rounded-lg bg-govBg text-govGold flex items-center justify-center border border-govBorder">
+                        <i class="fa-solid fa-house-chimney text-lg"></i>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-600 mt-3 pt-2.5 border-t border-slate-100">ग्रामपंचायत कर नोंदणीकृत मिळकती</p>
+            </div>
+
+            <!-- कार्ड 4: पाणी पुरवठा नळ वितरक खातेदार -->
+            <div class="bg-white border border-govBorder border-t-4 border-t-sky-700 rounded-lg p-5 shadow-sm">
+                <div class="flex items-start justify-between">
+                    <div>
+                        <p class="text-xs font-bold text-slate-500 uppercase tracking-wide">पाणी पुरवठा नळ वितरक खातेदार</p>
+                        <p class="text-3xl font-extrabold text-sky-800 mt-1">502</p>
+                    </div>
+                    <div class="w-10 h-10 rounded-lg bg-govBg text-sky-700 flex items-center justify-center border border-govBorder">
+                        <i class="fa-solid fa-faucet-drip text-lg"></i>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-600 mt-3 pt-2.5 border-t border-slate-100">नोंदणीकृत नळ पाणीपुरवठा जोडण्या</p>
+            </div>
+
+            <!-- कार्ड 5: जिल्हा परिषद शाळा -->
+            <div class="bg-white border border-govBorder border-t-4 border-t-govNavy rounded-lg p-5 shadow-sm">
+                <div class="flex items-start justify-between">
+                    <div>
+                        <p class="text-xs font-bold text-slate-500 uppercase tracking-wide">जिल्हा परिषद शाळा</p>
+                        <p class="text-3xl font-extrabold text-govNavy mt-1">5</p>
+                    </div>
+                    <div class="w-10 h-10 rounded-lg bg-govBg text-govNavy flex items-center justify-center border border-govBorder">
+                        <i class="fa-solid fa-school text-lg"></i>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-600 mt-3 pt-2.5 border-t border-slate-100">एकूण पटसंख्या: <strong class="text-slate-900">239</strong> विद्यार्थी</p>
+            </div>
+
+            <!-- कार्ड 6: अंगणवाडी केंद्रे -->
+            <div class="bg-white border border-govBorder border-t-4 border-t-indiaSaffron rounded-lg p-5 shadow-sm">
+                <div class="flex items-start justify-between">
+                    <div>
+                        <p class="text-xs font-bold text-slate-500 uppercase tracking-wide">अंगणवाडी केंद्रे</p>
+                        <p class="text-3xl font-extrabold text-indiaSaffron mt-1">7</p>
+                    </div>
+                    <div class="w-10 h-10 rounded-lg bg-govBg text-indiaSaffron flex items-center justify-center border border-govBorder">
+                        <i class="fa-solid fa-children text-lg"></i>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-600 mt-3 pt-2.5 border-t border-slate-100">एकूण लाभार्थी बालके: <strong class="text-slate-900">332</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. शाळा व अंगणवाडी माहिती (Official Striped Tables) ==================== -->
+    <section id="education" class="py-12 bg-white border-y border-govBorder">
+        <div class="max-w-7xl mx-auto px-4 space-y-10">
+            <div class="border-l-4 border-govNavy pl-3.5">
+                <h3 class="text-xl sm:text-2xl font-extrabold text-govNavy">शाळा व अंगणवाडी माहिती</h3>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">मुंगी ग्रामपंचायत कार्यक्षेत्रातील जिल्हा परिषद प्राथमिक शाळा व अंगणवाडी केंद्रांचा तपशील</p>
+            </div>
+
+            <!-- टेबल 1: जिल्हा परिषद प्राथमिक शाळा (5) -->
+            <div>
+                <h4 class="text-base sm:text-lg font-bold text-govNavy mb-3 flex items-center gap-2">
+                    <i class="fa-solid fa-graduation-cap text-govGold"></i>
+                    <span>तक्ता १: जिल्हा परिषद प्राथमिक शाळा (एकूण ५)</span>
+                </h4>
+                <div class="overflow-x-auto border border-govBorder rounded-lg shadow-sm">
+                    <table class="w-full text-sm text-left border-collapse">
+                        <thead class="bg-govNavy text-white">
+                            <tr>
+                                <th class="px-4 py-3 border-r border-slate-600 w-16 text-center">अ.क्र.</th>
+                                <th class="px-4 py-3 border-r border-slate-600">शाळेचे नाव</th>
+                                <th class="px-4 py-3 border-r border-slate-600 text-center w-24">मुले</th>
+                                <th class="px-4 py-3 border-r border-slate-600 text-center w-24">मुली</th>
+                                <th class="px-4 py-3 text-center w-24">एकूण</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-govBorder">
+                            <tr class="bg-white hover:bg-slate-50">
+                                <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">1</td>
+                                <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">जिल्हा परिषद प्राथमिक शाळा मुंगी</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">80</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">83</td>
+                                <td class="px-4 py-3 text-center font-bold text-govNavy">163</td>
+                            </tr>
+                            <tr class="bg-govBg hover:bg-slate-100">
+                                <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">2</td>
+                                <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">जिल्हा परिषद प्राथमिक शाळा बरडवस्ती</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">03</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">12</td>
+                                <td class="px-4 py-3 text-center font-bold text-govNavy">15</td>
+                            </tr>
+                            <tr class="bg-white hover:bg-slate-50">
+                                <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">3</td>
+                                <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">जिल्हा परिषद प्राथमिक शाळा येळवंते वस्ती</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">12</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">09</td>
+                                <td class="px-4 py-3 text-center font-bold text-govNavy">21</td>
+                            </tr>
+                            <tr class="bg-govBg hover:bg-slate-100">
+                                <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">4</td>
+                                <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">जिल्हा परिषद प्राथमिक शाळा कोळीवस्ती</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">15</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">09</td>
+                                <td class="px-4 py-3 text-center font-bold text-govNavy">24</td>
+                            </tr>
+                            <tr class="bg-white hover:bg-slate-50">
+                                <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">5</td>
+                                <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">जिल्हा परिषद प्राथमिक शाळा ढाकणेवस्ती</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">8</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">8</td>
+                                <td class="px-4 py-3 text-center font-bold text-govNavy">16</td>
+                            </tr>
+                        </tbody>
+                        <tfoot class="bg-slate-100 border-t-2 border-govNavy font-extrabold text-govNavy">
+                            <tr>
+                                <td colspan="2" class="px-4 py-3 border-r border-govBorder text-right">एकूण पटसंख्या (५ शाळा)</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">118</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">121</td>
+                                <td class="px-4 py-3 text-center">239</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+
+            <!-- टेबल 2: अंगणवाडी केंद्रे (7) -->
+            <div>
+                <h4 class="text-base sm:text-lg font-bold text-govNavy mb-3 flex items-center gap-2">
+                    <i class="fa-solid fa-child-reaching text-indiaSaffron"></i>
+                    <span>तक्ता २: अंगणवाडी केंद्रे (एकूण ७)</span>
+                </h4>
+                <div class="overflow-x-auto border border-govBorder rounded-lg shadow-sm">
+                    <table class="w-full text-sm text-left border-collapse">
+                        <thead class="bg-govNavy text-white">
+                            <tr>
+                                <th class="px-4 py-3 border-r border-slate-600 w-16 text-center">अ.क्र.</th>
+                                <th class="px-4 py-3 border-r border-slate-600">अंगणवाडी केंद्राचे नाव</th>
+                                <th class="px-4 py-3 border-r border-slate-600 text-center w-24">मुले</th>
+                                <th class="px-4 py-3 border-r border-slate-600 text-center w-24">मुली</th>
+                                <th class="px-4 py-3 text-center w-24">एकूण</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-govBorder">
+                            <tr class="bg-white hover:bg-slate-50">
+                                <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">1</td>
+                                <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">अंगणवाडी केंद्र आंबेडकर नगर (हरिजनवस्ती)</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">28</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">31</td>
+                                <td class="px-4 py-3 text-center font-bold text-govNavy">59</td>
+                            </tr>
+                            <tr class="bg-govBg hover:bg-slate-100">
+                                <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">2</td>
+                                <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">अंगणवाडी केंद्र साठे नगर (मातंगवस्ती)</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">37</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">21</td>
+                                <td class="px-4 py-3 text-center font-bold text-govNavy">58</td>
+                            </tr>
+                            <tr class="bg-white hover:bg-slate-50">
+                                <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">3</td>
+                                <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">अंगणवाडी केंद्र हिंगे वस्ती</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">25</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">23</td>
+                                <td class="px-4 py-3 text-center font-bold text-govNavy">48</td>
+                            </tr>
+                            <tr class="bg-govBg hover:bg-slate-100">
+                                <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">4</td>
+                                <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">अंगणवाडी केंद्र कोळीवस्ती</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">19</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">14</td>
+                                <td class="px-4 py-3 text-center font-bold text-govNavy">33</td>
+                            </tr>
+                            <tr class="bg-white hover:bg-slate-50">
+                                <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">5</td>
+                                <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">अंगणवाडी केंद्र वाघानवस्ती</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">15</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">16</td>
+                                <td class="px-4 py-3 text-center font-bold text-govNavy">31</td>
+                            </tr>
+                            <tr class="bg-govBg hover:bg-slate-100">
+                                <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">6</td>
+                                <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">अंगणवाडी केंद्र रकटे वस्ती</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">25</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">10</td>
+                                <td class="px-4 py-3 text-center font-bold text-govNavy">35</td>
+                            </tr>
+                            <tr class="bg-white hover:bg-slate-50">
+                                <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">7</td>
+                                <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">अंगणवाडी केंद्र राजेभोसले गल्ली</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">38</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">30</td>
+                                <td class="px-4 py-3 text-center font-bold text-govNavy">68</td>
+                            </tr>
+                        </tbody>
+                        <tfoot class="bg-slate-100 border-t-2 border-govNavy font-extrabold text-govNavy">
+                            <tr>
+                                <td colspan="2" class="px-4 py-3 border-r border-govBorder text-right">एकूण बालके (७ अंगणवाडी केंद्रे)</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">187</td>
+                                <td class="px-4 py-3 border-r border-govBorder text-center">145</td>
+                                <td class="px-4 py-3 text-center">332</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 9. पदाधिकारी व कर्मचारी निर्देशिका ==================== -->
+    <section id="staff" class="py-12 max-w-7xl mx-auto px-4 w-full">
+        <div class="border-l-4 border-govNavy pl-3.5 mb-7">
+            <h3 class="text-xl sm:text-2xl font-extrabold text-govNavy">पदाधिकारी व कर्मचारी निर्देशिका</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">अधिकृत संपर्क साधण्यासाठी खालील मोबाईल क्रमांकांवर थेट कॉल करा</p>
+        </div>
+
+        <div class="overflow-x-auto bg-white border border-govBorder rounded-lg shadow-sm">
+            <table class="w-full text-sm text-left border-collapse">
+                <thead class="bg-govNavy text-white">
+                    <tr>
+                        <th class="px-4 py-3 border-r border-slate-600 w-16 text-center">अ.क्र.</th>
+                        <th class="px-4 py-3 border-r border-slate-600">पदनाम</th>
+                        <th class="px-4 py-3 border-r border-slate-600">पूर्ण नाव</th>
+                        <th class="px-4 py-3 text-center w-48">संपर्क क्रमांक</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-govBorder">
+                    <tr class="bg-white hover:bg-slate-50">
+                        <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">1</td>
+                        <td class="px-4 py-3 border-r border-govBorder font-bold text-govNavy">सरपंच / प्रशासक</td>
+                        <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">सौ. ललिता राजेंद्र ढमढेरे</td>
+                        <td class="px-4 py-3 text-center">
+                            <a href="tel:9850309990" class="inline-flex items-center gap-1.5 text-indiaGreen hover:underline font-bold">
+                                <i class="fa-solid fa-phone"></i> 9850309990
+                            </a>
+                        </td>
+                    </tr>
+                    <tr class="bg-govBg hover:bg-slate-100">
+                        <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">2</td>
+                        <td class="px-4 py-3 border-r border-govBorder font-bold text-govNavy">ग्रामपंचायत अधिकारी</td>
+                        <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">श्री. रमेश रावसू राठोड</td>
+                        <td class="px-4 py-3 text-center">
+                            <a href="tel:7588543590" class="inline-flex items-center gap-1.5 text-indiaGreen hover:underline font-bold">
+                                <i class="fa-solid fa-phone"></i> 7588543590
+                            </a>
+                        </td>
+                    </tr>
+                    <tr class="bg-white hover:bg-slate-50">
+                        <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">3</td>
+                        <td class="px-4 py-3 border-r border-govBorder font-bold text-govNavy">संगणक परिचालक</td>
+                        <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">श्री. प्रविण सुधाकर बल्लाळ</td>
+                        <td class="px-4 py-3 text-center">
+                            <a href="tel:9028140687" class="inline-flex items-center gap-1.5 text-indiaGreen hover:underline font-bold">
+                                <i class="fa-solid fa-phone"></i> 9028140687
+                            </a>
+                        </td>
+                    </tr>
+                    <tr class="bg-govBg hover:bg-slate-100">
+                        <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">4</td>
+                        <td class="px-4 py-3 border-r border-govBorder font-bold text-govNavy">लिपीक</td>
+                        <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">श्रीमती मिना सुरेश झोरे</td>
+                        <td class="px-4 py-3 text-center">
+                            <a href="tel:8830063839" class="inline-flex items-center gap-1.5 text-indiaGreen hover:underline font-bold">
+                                <i class="fa-solid fa-phone"></i> 8830063839
+                            </a>
+                        </td>
+                    </tr>
+                    <tr class="bg-white hover:bg-slate-50">
+                        <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">5</td>
+                        <td class="px-4 py-3 border-r border-govBorder font-bold text-govNavy">पाणी पुरवठा कर्मचारी</td>
+                        <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">श्री. नवनाथ आबा वाल्हेकर</td>
+                        <td class="px-4 py-3 text-center">
+                            <a href="tel:9822820703" class="inline-flex items-center gap-1.5 text-indiaGreen hover:underline font-bold">
+                                <i class="fa-solid fa-phone"></i> 9822820703
+                            </a>
+                        </td>
+                    </tr>
+                    <tr class="bg-govBg hover:bg-slate-100">
+                        <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">6</td>
+                        <td class="px-4 py-3 border-r border-govBorder font-bold text-govNavy">शिपाई</td>
+                        <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">श्री. ईसुब हबीब बेग</td>
+                        <td class="px-4 py-3 text-center">
+                            <a href="tel:9689075017" class="inline-flex items-center gap-1.5 text-indiaGreen hover:underline font-bold">
+                                <i class="fa-solid fa-phone"></i> 9689075017
+                            </a>
+                        </td>
+                    </tr>
+                    <tr class="bg-white hover:bg-slate-50">
+                        <td class="px-4 py-3 border-r border-govBorder text-center font-semibold">7</td>
+                        <td class="px-4 py-3 border-r border-govBorder font-bold text-govNavy">ग्रामरोजगार सहाय्यक</td>
+                        <td class="px-4 py-3 border-r border-govBorder font-medium text-slate-900">श्री. सतिष भगवान वाल्हेकर</td>
+                        <td class="px-4 py-3 text-center">
+                            <a href="tel:8408844638" class="inline-flex items-center gap-1.5 text-indiaGreen hover:underline font-bold">
+                                <i class="fa-solid fa-phone"></i> 8408844638
+                            </a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- ==================== 10. महत्त्वाची शासकीय पोर्टल्स ==================== -->
+    <section id="portals" class="py-12 bg-white border-y border-govBorder">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="border-l-4 border-govNavy pl-3.5 mb-7">
+                <h3 class="text-xl sm:text-2xl font-extrabold text-govNavy">महत्त्वाची शासकीय पोर्टल्स</h3>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">अधिकृत दाखले, निधी अहवाल आणि सातबारा नोंदींसाठी थेट शासकीय दुवे</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <a href="https://egramswaraj.gov.in/" target="_blank" rel="noopener noreferrer"
+                   class="group p-5 rounded-lg border border-govBorder bg-govBg hover:bg-govNavy hover:text-white transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <i class="fa-solid fa-landmark-dome text-2xl text-govNavy group-hover:text-govGold mb-3"></i>
+                        <h4 class="font-bold text-base">e-GramSwaraj</h4>
+                        <p class="text-xs text-slate-600 group-hover:text-slate-200 mt-1">GPDP आराखडा, लेखा-जोखा व खर्च अहवाल</p>
+                    </div>
+                    <span class="text-xs font-bold text-govNavy group-hover:text-govGold mt-4 inline-flex items-center gap-1">
+                        भेट द्या <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </span>
+                </a>
+
+                <a href="https://aaplesarkar.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer"
+                   class="group p-5 rounded-lg border border-govBorder bg-govBg hover:bg-govNavy hover:text-white transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <i class="fa-solid fa-file-signature text-2xl text-indiaSaffron group-hover:text-govGold mb-3"></i>
+                        <h4 class="font-bold text-base">आपले सरकार</h4>
+                        <p class="text-xs text-slate-600 group-hover:text-slate-200 mt-1">ऑनलाइन दाखले व नागरिक सेवा</p>
+                    </div>
+                    <span class="text-xs font-bold text-govNavy group-hover:text-govGold mt-4 inline-flex items-center gap-1">
+                        भेट द्या <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </span>
+                </a>
+
+                <a href="https://meripanchayat.gov.in/" target="_blank" rel="noopener noreferrer"
+                   class="group p-5 rounded-lg border border-govBorder bg-govBg hover:bg-govNavy hover:text-white transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <i class="fa-solid fa-mobile-screen-button text-2xl text-indiaGreen group-hover:text-govGold mb-3"></i>
+                        <h4 class="font-bold text-base">Meri Panchayat</h4>
+                        <p class="text-xs text-slate-600 group-hover:text-slate-200 mt-1">ग्रामपंचायत विकास कामे व माहिती</p>
+                    </div>
+                    <span class="text-xs font-bold text-govNavy group-hover:text-govGold mt-4 inline-flex items-center gap-1">
+                        भेट द्या <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </span>
+                </a>
+
+                <a href="https://bhulekh.mahabhumi.gov.in/" target="_blank" rel="noopener noreferrer"
+                   class="group p-5 rounded-lg border border-govBorder bg-govBg hover:bg-govNavy hover:text-white transition shadow-sm flex flex-col justify-between">
+                    <div>
+                        <i class="fa-solid fa-map text-2xl text-sky-700 group-hover:text-govGold mb-3"></i>
+                        <h4 class="font-bold text-base">महाभूलेख (७/१२)</h4>
+                        <p class="text-xs text-slate-600 group-hover:text-slate-200 mt-1">अधिकृत ७/१२ व ८अ उतारा पहा</p>
+                    </div>
+                    <span class="text-xs font-bold text-govNavy group-hover:text-govGold mt-4 inline-flex items-center gap-1">
+                        भेट द्या <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 11. फोटो गॅलरी (Fallback सह) ==================== -->
+    <section id="gallery" class="py-12 max-w-7xl mx-auto px-4 w-full">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-7">
+            <div class="border-l-4 border-govNavy pl-3.5">
+                <h3 class="text-xl sm:text-2xl font-extrabold text-govNavy">फोटो गॅलरी</h3>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">ग्रामपंचायत कार्यालय, ग्रामसभा व विकासकामांची क्षणचित्रे</p>
+            </div>
+            <p class="text-xs text-slate-500">
+                (<code class="bg-slate-200 px-1.5 py-0.5 rounded">images/office.jpg</code>, <code class="bg-slate-200 px-1.5 py-0.5 rounded">gramsabha.jpg</code>, <code class="bg-slate-200 px-1.5 py-0.5 rounded">water.jpg</code> अपलोड करा)
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <!-- स्लॉट 1 -->
+            <figure class="bg-white border border-govBorder rounded-lg overflow-hidden shadow-sm">
+                <div class="h-52 bg-govNavy flex items-center justify-center relative">
+                    <img src="images/office.jpg" alt="ग्रामपंचायत कार्यालय मुंगी" class="w-full h-52 object-cover"
+                         onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');">
+                    <div class="hidden flex-col items-center justify-center text-center p-4 text-slate-200">
+                        <i class="fa-solid fa-building-columns text-4xl text-govGold mb-2"></i>
+                        <span class="text-xs font-semibold">images/office.jpg येथे अपलोड करा</span>
+                    </div>
+                </div>
+                <figcaption class="p-3.5 text-sm font-bold text-govNavy border-t border-govBorder">
+                    ग्रामपंचायत कार्यालय मुंगी
+                </figcaption>
+            </figure>
+
+            <!-- स्लॉट 2 -->
+            <figure class="bg-white border border-govBorder rounded-lg overflow-hidden shadow-sm">
+                <div class="h-52 bg-govDark flex items-center justify-center relative">
+                    <img src="images/gramsabha.jpg" alt="ग्रामसभा बैठक मुंगी" class="w-full h-52 object-cover"
+                         onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');">
+                    <div class="hidden flex-col items-center justify-center text-center p-4 text-slate-200">
+                        <i class="fa-solid fa-users-rectangle text-4xl text-govGold mb-2"></i>
+                        <span class="text-xs font-semibold">images/gramsabha.jpg येथे अपलोड करा</span>
+                    </div>
+                </div>
+                <figcaption class="p-3.5 text-sm font-bold text-govNavy border-t border-govBorder">
+                    ग्रामसभा व लोकसहभाग उपक्रम
+                </figcaption>
+            </figure>
+
+            <!-- स्लॉट 3 -->
+            <figure class="bg-white border border-govBorder rounded-lg overflow-hidden shadow-sm">
+                <div class="h-52 bg-govNavy flex items-center justify-center relative">
+                    <img src="images/water.jpg" alt="पाणी पुरवठा योजना मुंगी" class="w-full h-52 object-cover"
+                         onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');">
+                    <div class="hidden flex-col items-center justify-center text-center p-4 text-slate-200">
+                        <i class="fa-solid fa-droplet text-4xl text-sky-300 mb-2"></i>
+                        <span class="text-xs font-semibold">images/water.jpg येथे अपलोड करा</span>
+                    </div>
+                </div>
+                <figcaption class="p-3.5 text-sm font-bold text-govNavy border-t border-govBorder">
+                    पाणी पुरवठा योजना (५०२ खातेदार)
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- ==================== 12. नागरिक तक्रार व सूचना अर्ज ==================== -->
+    <section id="contact" class="py-12 bg-white border-t border-govBorder">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+            <!-- संपर्क माहिती -->
+            <div class="bg-govBg border border-govBorder rounded-lg p-6 sm:p-7 space-y-5">
+                <div class="border-l-4 border-govNavy pl-3">
+                    <h3 class="text-xl font-extrabold text-govNavy">संपर्क व कार्यालयीन पत्ता</h3>
+                </div>
+                <div class="space-y-3 text-sm text-slate-700">
+                    <p class="flex items-start gap-3">
+                        <i class="fa-solid fa-location-dot text-govNavy mt-1"></i>
+                        <span><strong>ग्रामपंचायत कार्यालय मुंगी</strong><br>तालुका शेवगाव, जिल्हा अहिल्यानगर, महाराष्ट्र</span>
+                    </p>
+                    <p class="flex items-center gap-3">
+                        <i class="fa-solid fa-envelope text-govNavy"></i>
+                        <a href="mailto:mungigp@gmail.com" class="font-bold text-govNavy hover:underline">mungigp@gmail.com</a>
+                    </p>
+                </div>
+                <div class="p-4 rounded bg-amber-50 border border-amber-200 text-xs text-slate-700 leading-relaxed">
+                    <strong>महत्त्वाची टीप:</strong> समोरील अर्ज केवळ स्थानिक संदर्भ टोकन (<code>MNG-2026-XXX</code>) तयार करतो. अधिकृत तक्रार निवारणासाठी ईमेलवर संपर्क साधा किंवा कार्यालयात प्रत्यक्ष अर्ज द्या.
+                </div>
+            </div>
+
+            <!-- तक्रार व सूचना फॉर्म -->
+            <div class="bg-white border border-govBorder border-t-4 border-t-govNavy rounded-lg p-6 sm:p-7 shadow-sm">
+                <h3 class="text-xl font-extrabold text-govNavy mb-4">नागरिक तक्रार व सूचना अर्ज</h3>
+                <form id="grievance-form" class="space-y-4">
+                    <div>
+                        <label for="g-name" class="block text-sm font-semibold text-slate-700 mb-1">अर्जदाराचे पूर्ण नाव *</label>
+                        <input id="g-name" type="text" required placeholder="उदा. श्री. राजेंद्र पाटील"
+                               class="w-full px-3.5 py-2.5 rounded border border-govBorder focus:border-govNavy focus:ring-1 focus:ring-govNavy outline-none text-sm">
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="g-phone" class="block text-sm font-semibold text-slate-700 mb-1">मोबाईल क्रमांक *</label>
+                            <input id="g-phone" type="tel" required pattern="[0-9]{10}" placeholder="१० अंकी नंबर"
+                                   class="w-full px-3.5 py-2.5 rounded border border-govBorder focus:border-govNavy focus:ring-1 focus:ring-govNavy outline-none text-sm">
+                        </div>
+                        <div>
+                            <label for="g-subject" class="block text-sm font-semibold text-slate-700 mb-1">तक्रार / सूचनेचा विषय</label>
+                            <select id="g-subject" class="w-full px-3.5 py-2.5 rounded border border-govBorder bg-white text-sm outline-none focus:border-govNavy">
+                                <option>पाणी पुरवठा / नळ जोडणी</option>
+                                <option>घरपट्टी / कर आकारणी</option>
+                                <option>रस्ते / स्वच्छता / दिवाबत्ती</option>
+                                <option>शाळा / अंगणवाडी सुविधा</option>
+                                <option>इतर सूचना</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label for="g-details" class="block text-sm font-semibold text-slate-700 mb-1">सविस्तर माहिती *</label>
+                        <textarea id="g-details" rows="3" required placeholder="आपली तक्रार किंवा सूचना येथे लिहा..."
+                                  class="w-full px-3.5 py-2.5 rounded border border-govBorder focus:border-govNavy focus:ring-1 focus:ring-govNavy outline-none text-sm"></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-3 rounded bg-govNavy hover:bg-govDark text-white font-bold text-sm transition shadow">
+                        <i class="fa-solid fa-ticket mr-1.5"></i> संदर्भ टोकन तयार करा
+                    </button>
+                </form>
+
+                <!-- तयार झालेले टोकन बॉक्स -->
+                <div id="token-output" class="hidden mt-5 p-4 rounded-lg bg-emerald-50 border border-emerald-300 text-slate-800">
+                    <div class="flex items-center justify-between gap-2">
+                        <div>
+                            <p class="text-xs font-bold text-indiaGreen">संदर्भ टोकन यशस्वीरित्या तयार झाले</p>
+                            <p id="token-code" class="text-xl font-extrabold text-govNavy tracking-wide mt-0.5"></p>
+                        </div>
+                        <button type="button" id="copy-token-btn" class="px-3 py-1.5 rounded bg-govNavy text-white text-xs font-bold hover:bg-govDark">
+                            कॉपी करा
+                        </button>
+                    </div>
+                    <p id="token-meta" class="text-xs text-slate-600 mt-2"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 13. अधिकृत फूटर (#081C36) ==================== -->
+    <div class="tricolor-strip mt-auto" aria-hidden="true">
+        <div class="saffron"></div>
+        <div class="white"></div>
+        <div class="green"></div>
+    </div>
+    <footer class="bg-govDark text-slate-200 py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center space-y-3">
+            <h4 class="text-base sm:text-lg font-extrabold text-white">
+                ग्रामपंचायत कार्यालय मुंगी, तालुका शेवगाव, जिल्हा अहिल्यानगर
+            </h4>
+            <p class="text-xs sm:text-sm">
+                अधिकृत ईमेल: <a href="mailto:mungigp@gmail.com" class="text-govGold hover:underline font-semibold">mungigp@gmail.com</a>
+            </p>
+            <p class="max-w-4xl mx-auto text-xs text-slate-300 leading-relaxed border-t border-slate-700 pt-3">
+                <strong>अस्वीकरण (Disclaimer):</strong> हे संकेतस्थळ केवळ नागरिक माहिती व सोयीसाठी तयार केलेले पूरक माहिती माध्यम आहे. सर्व अधिकृत आर्थिक, कायदेशीर, निधी व ठरावविषयक नोंदींसाठी भारत सरकारचे <strong>e-GramSwaraj</strong> पोर्टल व संबंधित शासकीय अभिलेखच अंतिम व ग्राह्य मानले जातील.
+            </p>
+            <p class="text-xs text-slate-400">© 2026 ग्रामपंचायत कार्यालय मुंगी. सर्व हक्क राखीव.</p>
+        </div>
+    </footer>
+
+    <!-- टोस्ट मेसेज बॉक्स -->
+    <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 bg-govDark border border-govGold text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-full shadow-xl z-50"></div>
+
+    <!-- ==================== JavaScript ==================== -->
+    <script>
+        // 1. अ‍ॅक्सेसिबिलिटी फॉन्ट आकार नियंत्रणे (A-, A, A+)
+        let currentFontSize = 16;
+        function changeFontSize(delta) {
+            currentFontSize = Math.min(20, Math.max(13, currentFontSize + delta));
+            document.documentElement.style.fontSize = currentFontSize + 'px';
+        }
+        function resetFontSize() {
+            currentFontSize = 16;
+            document.documentElement.style.fontSize = '16px';
+        }
+
+        // 2. मोबाईल मेनू टॉगल
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // 3. टोस्ट सूचना व कॉपी फंक्शन
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.remove('hidden');
+            clearTimeout(window.__toastTimer);
+            window.__toastTimer = setTimeout(() => toast.classList.add('hidden'), 2500);
+        }
+
+        function copyText(text) {
+            try {
+                const temp = document.createElement('textarea');
+                temp.value = text;
+                temp.setAttribute('readonly', '');
+                temp.style.position = 'absolute';
+                temp.style.left = '-9999px';
+                document.body.appendChild(temp);
+                temp.select();
+                document.execCommand('copy');
+                document.body.removeChild(temp);
+                showToast('कॉपी झाले: ' + text);
+            } catch (e) {
+                showToast('कॉपी करता आले नाही: ' + text);
+            }
+        }
+
+        // 4. तक्रार व सूचना टोकन जनरेटर (MNG-2026-XXX)
+        let generatedToken = '';
+        document.getElementById('grievance-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('g-name').value.trim();
+            const phone = document.getElementById('g-phone').value.trim();
+            const subject = document.getElementById('g-subject').value;
+            const randomNum = Math.floor(100 + Math.random() * 900);
+            generatedToken = 'MNG-2026-' + randomNum;
+
+            document.getElementById('token-code').textContent = generatedToken;
+            document.getElementById('token-meta').textContent = 'अर्जदार: ' + name + ' | मोबाईल: ' + phone + ' | विषय: ' + subject;
+            document.getElementById('token-output').classList.remove('hidden');
+            showToast('संदर्भ टोकन तयार झाले: ' + generatedToken);
+            this.reset();
+        });
+
+        document.getElementById('copy-token-btn').addEventListener('click', () => {
+            if (generatedToken) copyText(generatedToken);
+        });
+    </script>
+</body>
+</html>
